@@ -6,8 +6,8 @@ from pathlib import Path
 
 MAX_CHARACTERS = 240
 LINE = (
-    "When the Wi-Fi dies, I'll interview my abandoned hobbies and ask the guitar "
-    "to explain its six-year gap."
+    "When the Wi-Fi dies, I'll put a tollbooth on the cat flap and spend the "
+    "afternoon in witness protection."
 )
 
 
